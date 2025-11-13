@@ -29,6 +29,14 @@ noise_function: gaussian
               # div_gaussian
               # hh_decomp_div_free
               # cached_div
+              # hybrid
+
+# === hybrid noise settings ===
+use_hybrid_noise: true
+hybrid_weight_schedule: cosine  # cosine, linear, sigmoid
+                                # cosine: w_t = 0.5 * (1 - cos(π * t/T))
+                                # linear: w_t = t/T
+                                # sigmoid: w_t = sigmoid(a * (t/T - 0.5))
 
 loss_function: mse
               # mse
